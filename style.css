@@ -1,0 +1,28 @@
+.pic{
+    width:  180px;
+    height: 180px;
+}
+.card{
+    border: 1px dotted blue;
+    padding: 20px;
+    display: flex;
+    background: #ddebf8;
+    width: 600px;
+    border-bottom: pink 5px solid;
+    font-size: 20px;
+    justify-content: space-around;
+    /* margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px; */
+     color: #2b2839;
+     margin: 50px auto 0 auto;
+}
+
+
+.text{
+    /* font-style:italic ; */
+    text-align: center;
+    font-family: Verdana,;
+     
+}
+
